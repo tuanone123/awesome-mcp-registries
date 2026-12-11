@@ -51,6 +51,7 @@ These expect an explicit submission — a web form, a CLI publish, or a GitHub c
 - [mcpservers.org](https://mcpservers.org/) — Lightweight community directory; quick web / GitHub submission.
 - [Fleur](https://www.fleurmcp.com/) — App-store-style marketplace for MCP; submit your server for listing.
 - [mcp.run](https://mcp.run/) — Hosted registry/runtime for MCP "servlets"; publish to make servers installable.
+- [Stack Registry](https://stack-registry-2u7.pages.dev/) — Curated directory of MCP servers, agent skill packs and MCP frameworks; install snippets are copied verbatim from each maintainer's README with the date checked. Submit for free via the web form at https://stack-registry-2u7.pages.dev/submit/.
 
 ## Awesome Lists (open a pull request)
 
