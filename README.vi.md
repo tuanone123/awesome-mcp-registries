@@ -51,6 +51,7 @@ Các nơi này cần một submission rõ ràng — form web, publish qua CLI, h
 - [mcpservers.org](https://mcpservers.org/) — Directory cộng đồng gọn nhẹ; nộp nhanh qua web / GitHub.
 - [Fleur](https://www.fleurmcp.com/) — Marketplace kiểu app-store cho MCP; nộp server để được niêm yết.
 - [mcp.run](https://mcp.run/) — Registry/runtime hosted cho các "servlet" MCP; publish để server cài đặt được.
+- [Stack Registry](https://stack-registry-2u7.pages.dev/) — Directory tuyển chọn các MCP server, gói agent skill và framework MCP; các đoạn cấu hình cài đặt được sao chép nguyên văn từ README của từng người bảo trì, kèm ngày kiểm tra. Nộp miễn phí qua form web tại https://stack-registry-2u7.pages.dev/submit/.
 
 ## Awesome List (mở pull request)
 
