@@ -51,6 +51,7 @@ Các nơi này cần một submission rõ ràng — form web, publish qua CLI, h
 - [mcpservers.org](https://mcpservers.org/) — Directory cộng đồng gọn nhẹ; nộp nhanh qua web / GitHub.
 - [Fleur](https://www.fleurmcp.com/) — Marketplace kiểu app-store cho MCP; nộp server để được niêm yết.
 - [mcp.run](https://mcp.run/) — Registry/runtime hosted cho các "servlet" MCP; publish để server cài đặt được.
+- [JustMCP](https://justmcp.openany.si/) — Directory mở các MCP server và agent skill có kiểm tra cài đặt; nộp bằng pull request vào [repo GitHub](https://github.com/siopenany/justmcp).
 
 ## Awesome List (mở pull request)
 
