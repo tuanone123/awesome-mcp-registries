@@ -38,6 +38,7 @@ Do this first: most other directories are downstream of the official registry an
 
 These crawl public GitHub and hosted endpoints automatically — you mainly need to make your repo discoverable and then **claim ownership** of the listing.
 
+- [Best MCP](https://bestmcp.it) - Search directory for 70,000+ MCP servers by name, service or task, with install commands, remote endpoints, auth types and listing pages; it checks GitHub daily and also accepts submissions via [bestmcp.it/submit](https://bestmcp.it/submit). Remote MCP endpoint: `https://bestmcp.it/mcp` (Streamable HTTP, no auth for basic search).
 - [Glama](https://glama.ai/mcp/servers) — Large registry + inspector that auto-indexes open-source servers from GitHub, extracts every tool/schema/annotation, and assigns a quality score. Claim your server to manage its listing and badge.
 - [PulseMCP](https://www.pulsemcp.com/) — Actively maintained directory with fast updates and strong support for remote HTTP servers. Submit at [pulsemcp.com/submit](https://www.pulsemcp.com/submit).
 - [mcp.so](https://mcp.so/) — One of the largest, high-traffic MCP directories. Submit via the web form at [mcp.so/submit](https://mcp.so/submit).

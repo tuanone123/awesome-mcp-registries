@@ -38,6 +38,7 @@ Làm cái này trước: phần lớn các directory khác đều nằm sau regi
 
 Các nơi này tự crawl GitHub công khai và các endpoint hosted — bạn chủ yếu cần làm cho repo dễ tìm thấy rồi **nhận quyền sở hữu (claim)** listing.
 
+- [Best MCP](https://bestmcp.it) - Directory tìm kiếm hơn 70.000 MCP server theo tên, dịch vụ hoặc tác vụ, kèm lệnh cài đặt, remote endpoint, loại xác thực và trang niêm yết; kiểm tra GitHub hằng ngày và cũng nhận submission qua [bestmcp.it/submit](https://bestmcp.it/submit). Remote MCP endpoint: `https://bestmcp.it/mcp` (Streamable HTTP, không cần xác thực cho tìm kiếm cơ bản).
 - [Glama](https://glama.ai/mcp/servers) — Registry + inspector lớn, tự lập chỉ mục server mã nguồn mở từ GitHub, trích xuất mọi tool/schema/annotation và chấm điểm chất lượng. Claim server để quản lý listing và badge.
 - [PulseMCP](https://www.pulsemcp.com/) — Directory được bảo trì tích cực, cập nhật nhanh, hỗ trợ mạnh server remote HTTP. Nộp tại [pulsemcp.com/submit](https://www.pulsemcp.com/submit).
 - [mcp.so](https://mcp.so/) — Một trong những directory MCP lớn nhất, lượng truy cập cao. Nộp qua form web tại [mcp.so/submit](https://mcp.so/submit).
