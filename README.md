@@ -51,6 +51,7 @@ These expect an explicit submission — a web form, a CLI publish, or a GitHub c
 - [mcpservers.org](https://mcpservers.org/) — Lightweight community directory; quick web / GitHub submission.
 - [Fleur](https://www.fleurmcp.com/) — App-store-style marketplace for MCP; submit your server for listing.
 - [mcp.run](https://mcp.run/) — Hosted registry/runtime for MCP "servlets"; publish to make servers installable.
+- [Plainstack](https://plainstack.pages.dev) — Directory of verified MCP servers and AI skills; submit an MCP server or skill through the free "+ Submit free" web form on the site ($0, no account or login).
 
 ## Awesome Lists (open a pull request)
 
