@@ -51,6 +51,7 @@ Các nơi này cần một submission rõ ràng — form web, publish qua CLI, h
 - [mcpservers.org](https://mcpservers.org/) — Directory cộng đồng gọn nhẹ; nộp nhanh qua web / GitHub.
 - [Fleur](https://www.fleurmcp.com/) — Marketplace kiểu app-store cho MCP; nộp server để được niêm yết.
 - [mcp.run](https://mcp.run/) — Registry/runtime hosted cho các "servlet" MCP; publish để server cài đặt được.
+- [Plainstack](https://plainstack.pages.dev) — Thư mục các MCP server và AI skill đã được kiểm chứng; nộp MCP server hoặc skill qua biểu mẫu web "+ Submit free" miễn phí trên trang ($0, không cần tài khoản hay đăng nhập).
 
 ## Awesome List (mở pull request)
 
